@@ -1,0 +1,79 @@
+# dependencies (bun install)
+node_modules
+bun.lockb
+
+# output
+out
+dist
+build
+*.tgz
+
+# code coverage
+coverage
+*.lcov
+.nyc_output
+
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# dotenv environment variable files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+.env*.local
+
+# caches
+.eslintcache
+.cache
+*.tsbuildinfo
+.bun
+
+# IntelliJ based IDEs
+.idea
+*.iml
+*.iws
+*.ipr
+
+# VS Code / Cursor
+.vscode
+.cursor
+
+# Finder (MacOS) folder config
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Optional: uncomment if you use these
+# .pnp
+# .pnp.js
