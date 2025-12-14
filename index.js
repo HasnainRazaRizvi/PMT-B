@@ -19,10 +19,10 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 app.get("/", (req, res) => {
-  res.send("Hello World");
+  res.send("Welcome to the PMT API");
 });
 app.get("/health", (req, res) => {
-    res.send("Server is running and Health is 98%");
+    res.send("Server is running and Health is 100%");
   });
 
 app.use("/api/auth", authRoutes);
