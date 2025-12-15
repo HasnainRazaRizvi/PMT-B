@@ -1,9 +1,11 @@
 import { connect } from "./src/config/Database";
 import morgan from "morgan";
 import cors from "cors";
+import authMiddleware from "./src/middleware/auth.middleware";
 const express = require("express");
 const app = express();
 const authRoutes = require("./src/routes/auth.routes");
+const projectRoutes = require("./src/routes/projects.routes");
 const PORT = process.env.PORT || 3000;
 connect();
 
@@ -26,6 +28,7 @@ app.get("/health", (req, res) => {
   });
 
 app.use("/api/auth", authRoutes);
+app.use("/api/project",authMiddleware,  projectRoutes);
 
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
